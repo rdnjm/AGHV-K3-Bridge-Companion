@@ -1,7 +1,8 @@
-# K3 Fibonacci Bridge — Companion Data
+# AGHV K3 Bridge — Companion Data
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![GitHub repo](https://img.shields.io/badge/GitHub-rdnjm/AGHV--K3--Bridge--Companion-181717?logo=github)](https://github.com/rdnjm/AGHV-K3-Bridge-Companion)
 
 Code and reproducibility artifacts accompanying the paper:
 
