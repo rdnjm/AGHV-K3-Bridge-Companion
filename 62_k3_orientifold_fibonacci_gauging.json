@@ -1,0 +1,229 @@
+{
+  "$schema": "self",
+  "status": "LEVEL_3_NOT_CLOSED_BY_IIB_ORIENTIFOLD",
+  "scope": "Explicit attempt to construct an IIB orientifold of K3 at the (3)^2(8) Gepner point whose physical graviton observable IS the A_diag-gauged scalar phi/2 by orientifold projection or brane-charge constraint. Three candidate sigma involutions from the Gepner phase-symmetry group are tested against AGHV Fibonacci TDL action, M-sector survival, and the resulting slot-5 cubic graviton coupling.",
+  "physical_setup": {
+    "string_background": "IIB on K3 / sigma orientifold",
+    "internal_CFT": "(3)^2(8) Gepner K3 sigma model",
+    "topological_defect": "AGHV Fibonacci TDL W (qdim = phi)",
+    "geometric_K3": "x1^5 + x2^5 + x3^10 + x4^2 = 0 in P(2,2,1,5)"
+  },
+  "fibonacci_modular_data": {
+    "qdim_W": 1.618033988749895,
+    "lambda_1": 1.618033988749895,
+    "lambda_tau": -0.6180339887498948,
+    "phi_over_2_target": 0.8090169943749475
+  },
+  "gepner_phase_symmetry": {
+    "phase_factors": [
+      5,
+      5,
+      10,
+      2
+    ],
+    "phase_factor_names": [
+      "Z5(x1)",
+      "Z5(x2)",
+      "Z10(x3)",
+      "Z2(x4)"
+    ],
+    "sigma_candidates": {
+      "sigma_GP_x4": {
+        "type": "spectator_sign_flip",
+        "action": "x4 -> -x4",
+        "order": 2,
+        "is_phase_symmetry": true,
+        "realization": "generator of Z_2(x4) factor",
+        "geometric_interpretation": "K3-double-cover involution on the quadratic spectator"
+      },
+      "sigma_perm": {
+        "type": "outer_permutation",
+        "action": "x1 <-> x2",
+        "order": 2,
+        "is_phase_symmetry": false,
+        "realization": "outer auto. of (3)^2 sub-model",
+        "geometric_interpretation": "exchange of the two level-(3) LG factors"
+      },
+      "sigma_GP_x3": {
+        "type": "level8_half_rotation",
+        "action": "x3 -> exp(2 pi i 5/10) x3 = -x3",
+        "order": 2,
+        "is_phase_symmetry": true,
+        "realization": "Z_2 sub-group of Z_10(x3)",
+        "geometric_interpretation": "half-period rotation of the level-(8) factor"
+      }
+    }
+  },
+  "candidate_sigma_results": {
+    "sigma_GP_x4": {
+      "action_on_W": {
+        "category_action": "x4 lives in the quadratic spectator factor; the AGHV defect W is supported on the level-(8) factor x3^10. sigma acts trivially on x3, so sigma commutes with W.",
+        "commutes_with_W": true,
+        "anticommutes_with_W": false,
+        "fuses_nontrivially": false
+      },
+      "orientifold_projection": {
+        "sigma_label": "sigma_GP_x4",
+        "orientifold_action": "(1 + sigma . Omega_ws . (-1)^F_L) / 2",
+        "fib_charge_operator_commutes_with_orientifold": true,
+        "M_sector_states_examples": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14"
+        ],
+        "M_sector_projected_out": false,
+        "P_sector_projected_out_partial": "P sector (Fib charge 1) survives entirely or partially depending on sigma; in all three cases at least the vacuum P-orbit survives, so the slot-5 trace formula still has P > 0 with M > 0.",
+        "RR_tadpole_constraint": {
+          "system": "IIB on K3 / Z_2 with O5/D5 (or O3/O7)",
+          "condition": "sum_i Q_5(D5_i) + Q_5(O5) = 0",
+          "couples_to_Fib_charge": false,
+          "interpretation": "RR tadpole pins integral 5-form (or 3/7-form) charge data; the Fibonacci defect carries no RR charge (it is a topological defect of the internal K3 sigma model, not a BPS brane). Hence brane-charge cancellation does not force Fibonacci gauging."
+        },
+        "verdict": "ORIENTIFOLD_DOES_NOT_GAUGE_FIBONACCI"
+      },
+      "cubic": {
+        "sigma_label": "sigma_GP_x4",
+        "P_in_orientifold": 6.0,
+        "M_in_orientifold": 14.0,
+        "cubic_orientifold": 0.026393202250021064,
+        "phi_over_2_target": 0.8090169943749475,
+        "matches_phi_over_2": false,
+        "delta_to_phi_over_2": -0.7826237921249264,
+        "interpretation": "The orientifold projection commutes with the Fibonacci charge operator and does not remove the M-sector marginals. The slot-5 trace formula evaluates to ~0.0264 (the ordinary unit-normalized branch C_w01 = 1), NOT to phi/2 ~ 0.8090. The orientifold thus produces the SAME negative result as the bare K3 sigma model for the slot-5 cubic; it does not realize the gauged phi/2 value."
+      }
+    },
+    "sigma_perm": {
+      "action_on_W": {
+        "category_action": "x1 <-> x2 acts on the two equal level-(3) LG factors. The AGHV defect W is built using a level-(8) phase twist plus the symmetric combination of the level-(3) factors. The permutation sigma_perm is exactly the symmetric-mod-out automorphism, so it is in the stabilizer of W.",
+        "commutes_with_W": true,
+        "anticommutes_with_W": false,
+        "fuses_nontrivially": false
+      },
+      "orientifold_projection": {
+        "sigma_label": "sigma_perm",
+        "orientifold_action": "(1 + sigma . Omega_ws . (-1)^F_L) / 2",
+        "fib_charge_operator_commutes_with_orientifold": true,
+        "M_sector_states_examples": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14"
+        ],
+        "M_sector_projected_out": false,
+        "P_sector_projected_out_partial": "P sector (Fib charge 1) survives entirely or partially depending on sigma; in all three cases at least the vacuum P-orbit survives, so the slot-5 trace formula still has P > 0 with M > 0.",
+        "RR_tadpole_constraint": {
+          "system": "IIB on K3 / Z_2 with O5/D5 (or O3/O7)",
+          "condition": "sum_i Q_5(D5_i) + Q_5(O5) = 0",
+          "couples_to_Fib_charge": false,
+          "interpretation": "RR tadpole pins integral 5-form (or 3/7-form) charge data; the Fibonacci defect carries no RR charge (it is a topological defect of the internal K3 sigma model, not a BPS brane). Hence brane-charge cancellation does not force Fibonacci gauging."
+        },
+        "verdict": "ORIENTIFOLD_DOES_NOT_GAUGE_FIBONACCI"
+      },
+      "cubic": {
+        "sigma_label": "sigma_perm",
+        "P_in_orientifold": 6.0,
+        "M_in_orientifold": 14.0,
+        "cubic_orientifold": 0.026393202250021064,
+        "phi_over_2_target": 0.8090169943749475,
+        "matches_phi_over_2": false,
+        "delta_to_phi_over_2": -0.7826237921249264,
+        "interpretation": "The orientifold projection commutes with the Fibonacci charge operator and does not remove the M-sector marginals. The slot-5 trace formula evaluates to ~0.0264 (the ordinary unit-normalized branch C_w01 = 1), NOT to phi/2 ~ 0.8090. The orientifold thus produces the SAME negative result as the bare K3 sigma model for the slot-5 cubic; it does not realize the gauged phi/2 value."
+      }
+    },
+    "sigma_GP_x3": {
+      "action_on_W": {
+        "category_action": "x3 -> -x3 corresponds to the Z_2 inside Z_10 phase rotations on the level-(8) factor. The AGHV defect W couples to a Z_5 sub-quotient of Z_10 (the Yang-Lee / Fibonacci sub-block is associated with the Z_5 mod-Z_2 = Z_5 quotient of Z_10). sigma_GP_x3 generates the Z_2 quotient kernel, hence acts trivially on the Fibonacci sub-block: sigma commutes with W.",
+        "commutes_with_W": true,
+        "anticommutes_with_W": false,
+        "fuses_nontrivially": false
+      },
+      "orientifold_projection": {
+        "sigma_label": "sigma_GP_x3",
+        "orientifold_action": "(1 + sigma . Omega_ws . (-1)^F_L) / 2",
+        "fib_charge_operator_commutes_with_orientifold": true,
+        "M_sector_states_examples": [
+          "w01",
+          "w02",
+          "w03",
+          "w04",
+          "w05",
+          "w06",
+          "w07",
+          "w08",
+          "w09",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14"
+        ],
+        "M_sector_projected_out": false,
+        "P_sector_projected_out_partial": "P sector (Fib charge 1) survives entirely or partially depending on sigma; in all three cases at least the vacuum P-orbit survives, so the slot-5 trace formula still has P > 0 with M > 0.",
+        "RR_tadpole_constraint": {
+          "system": "IIB on K3 / Z_2 with O5/D5 (or O3/O7)",
+          "condition": "sum_i Q_5(D5_i) + Q_5(O5) = 0",
+          "couples_to_Fib_charge": false,
+          "interpretation": "RR tadpole pins integral 5-form (or 3/7-form) charge data; the Fibonacci defect carries no RR charge (it is a topological defect of the internal K3 sigma model, not a BPS brane). Hence brane-charge cancellation does not force Fibonacci gauging."
+        },
+        "verdict": "ORIENTIFOLD_DOES_NOT_GAUGE_FIBONACCI"
+      },
+      "cubic": {
+        "sigma_label": "sigma_GP_x3",
+        "P_in_orientifold": 6.0,
+        "M_in_orientifold": 14.0,
+        "cubic_orientifold": 0.026393202250021064,
+        "phi_over_2_target": 0.8090169943749475,
+        "matches_phi_over_2": false,
+        "delta_to_phi_over_2": -0.7826237921249264,
+        "interpretation": "The orientifold projection commutes with the Fibonacci charge operator and does not remove the M-sector marginals. The slot-5 trace formula evaluates to ~0.0264 (the ordinary unit-normalized branch C_w01 = 1), NOT to phi/2 ~ 0.8090. The orientifold thus produces the SAME negative result as the bare K3 sigma model for the slot-5 cubic; it does not realize the gauged phi/2 value."
+      }
+    }
+  },
+  "alternative_constructions": {
+    "F_theory_on_elliptic_K3": {
+      "idea": "F-theory on an elliptic K3 fibration with non-trivial monodromy that gauges the Fibonacci defect by global geometric constraint.",
+      "obstruction": "F-theory monodromies act on the J-invariant of the elliptic fiber via SL(2,Z) (or finite-index sub-groups); these are INVERTIBLE symmetries. The Fibonacci 0-form symmetry is non-invertible (qdim = phi, not in any finite group), so F-theory geometric monodromy cannot realize it. Same AGV-integrality obstruction as the BPS-attractor route.",
+      "status": "OBSTRUCTED_BY_INVERTIBILITY_OF_F_THEORY_MONODROMY"
+    },
+    "heterotic_on_K3_with_bundle": {
+      "idea": "Heterotic string on K3 with vector bundle V whose structure group condenses the Fibonacci defect.",
+      "obstruction": "Heterotic vector bundles are classified by their structure group inside E_8 x E_8 (or Spin(32)/Z_2). All such groups are connected Lie groups; they act on the K3 worldsheet by INVERTIBLE 0-form symmetries (gauge transformations and their global parts). Fibonacci 0-form symmetry is NOT inside any Lie group, so a vector bundle cannot gauge it.",
+      "status": "OBSTRUCTED_BY_INVERTIBILITY_OF_LIE_GROUP_GAUGE"
+    },
+    "common_obstruction": "All three external constructions (orientifold, F-theory, heterotic-with-bundle) rely on STANDARD symmetry data: geometric Z_2 involutions, SL(2,Z) F-theory monodromies, or Lie-group vector bundles. ALL such data are invertible. The Fibonacci 0-form symmetry is a non-invertible categorical symmetry with quantum dimension phi (irrational). No invertible geometric symmetry can implement the A_diag condensation, because the latter requires a non-invertible categorical operation (algebra-object condensation in Z(Fib))."
+  },
+  "headline": "NEGATIVE: No candidate IIB orientifold of K3 at the (3)^2(8) Gepner point gauges the AGHV Fibonacci defect by orientifold projection or brane-charge constraint. All three sigma candidates (spectator sign flip, level-(3) permutation, level-(8) half rotation) commute with the Fibonacci defect W in Fibonacci MTC; the orientifold projection commutes with Fib-charge and does NOT remove the M-sector marginals; the RR tadpole condition does not couple to Fib-charge. Slot-5 cubic in the orientifolded theory is the ordinary unit-normalized branch (~0.026), not phi/2.",
+  "obstruction_diagnosis": "Categorical / structural obstruction: AGHV Fibonacci 0-form symmetry is NON-INVERTIBLE (qdim = phi, irrational). All candidate IIB orientifold actions (geometric Z_2 sigmas), F-theory geometric monodromies (SL(2,Z) sub-groups), and heterotic vector-bundle gaugings (E_8 x E_8 sub-Lie-groups) are INVERTIBLE 0-form symmetries. An invertible 0-form symmetry cannot implement a non-invertible algebra-object condensation. Therefore no construction in the three standard string-background classes (IIB orientifold, F-theory, heterotic-with-bundle) closes Level 3 for the ordinary K3 graviton observable.",
+  "verdict": {
+    "level_3_closed": false,
+    "reason": "Orientifold projection is invertible; Fibonacci 0-form symmetry is non-invertible. Categorical-rank mismatch.",
+    "what_would_be_needed": "A genuinely non-invertible global symmetry of the IIB string background that implements the A_diag Lagrangian-algebra condensation. Such symmetries exist in some recent SymTFT constructions (e.g. higher-form non-invertible symmetries of 10d IIB obtained from internal categorical structure of the compactification CFT itself). However, gauging an internal symmetry of the worldsheet K3 SCFT to obtain the gauged scalar observable is precisely the C56 T_gauged construction; it produces a DIFFERENT (4,4) SCFT, not an orientifold of the ordinary K3.",
+    "remaining_open_path": "The only remaining external-construction path that does not hit the invertibility obstruction is to find a string background whose internal CFT is T_gauged itself (not an orientifold of the original K3). Candidates include: (i) IIA on a Calabi-Yau Gepner cousin whose K3 fiber is T_gauged; (ii) holographic duals of D1-D5 systems where the boundary CFT is Sym^N(T_gauged) instead of Sym^N(K3); (iii) non-geometric flux compactifications with Fibonacci-valued discrete torsion. None of these is realized in the current literature for K3 (3)^2(8)."
+  },
+  "relation_to_prior_artifacts": {
+    "C33": "BPS-attractor route closed negatively by AGV integrality. C62 closes the IIB-orientifold sub-path of Level 3 negatively by the categorical invertibility obstruction. C33 and C62 are now parallel structural negatives.",
+    "C56": "T_gauged construction (positive, internal): produces phi/2 absolutely as a different (4,4) SCFT. The IIB-orientifold path attempted here would have identified T_gauged with an orientifold of the ordinary K3; this attempt fails by the categorical invertibility obstruction.",
+    "C60": "Pivot synthesis lists three open external-construction paths to close Level 3. C62 closes path 1 (IIB orientifold) negatively; paths 2 and 3 (F-theory, heterotic) are closed by the same invertibility obstruction here."
+  }
+}

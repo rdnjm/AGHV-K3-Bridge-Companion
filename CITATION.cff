@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the accompanying paper, please cite both
+  the paper and this archive.
+title: >-
+  Code and reproducibility data for "Five Independent Routes to phi/2
+  in K3 Fibonacci-Defect Protected Observables: Bridge Theorems and a
+  Four-Fold Structural Bound"
+authors:
+  - family-names: Jacala
+    given-names: Jeremy
+    email: jeremy@ctlyst.pro
+    orcid: "https://orcid.org/0009-0002-8483-0206"
+type: software
+version: "1.0.0"
+date-released: 2026-05-03
+license: CC-BY-4.0
+keywords:
+  - K3 sigma model
+  - Fibonacci defect
+  - SymTFT
+  - non-invertible symmetries
+  - Mukai lattice
+  - AdS3/CFT2
+  - protected observables
+references:
+  - type: article
+    title: >-
+      Five Independent Routes to phi/2 in K3 Fibonacci-Defect Protected
+      Observables: Bridge Theorems and a Four-Fold Structural Bound
+    authors:
+      - family-names: Jacala
+        given-names: Jeremy
+    year: 2026
+    # doi: "10.48550/arXiv.XXXX.XXXXX"  # add after arXiv ID is assigned
+preferred-citation:
+  type: article
+  title: >-
+    Five Independent Routes to phi/2 in K3 Fibonacci-Defect Protected
+    Observables: Bridge Theorems and a Four-Fold Structural Bound
+  authors:
+    - family-names: Jacala
+      given-names: Jeremy
+      email: jeremy@ctlyst.pro
+  year: 2026
+  # doi: "10.48550/arXiv.XXXX.XXXXX"  # add after arXiv ID is assigned
+  # journal: "arXiv e-prints"  # uncomment if not journal-published

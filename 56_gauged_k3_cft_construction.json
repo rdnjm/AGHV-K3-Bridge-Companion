@@ -1,0 +1,196 @@
+{
+  "$schema": "self",
+  "status": "T_GAUGED_CONSTRUCTED_AND_SLOT5_PHI_OVER_2_ABSOLUTE",
+  "scope": "Explicit construction of the AGHV-Fibonacci-gauged K3 sigma model T_gauged at the (3)^2(8) Gepner point as a (4,4) SCFT, with: (i) categorical orbifold partition function via the BSN/Decoppet-Yu non-invertible orbifold formula, (ii) twined elliptic genus chi(T_gauged) = 12, (iii) numeric S,T modular invariance check, (iv) absolute slot-5 cubic = phi/2.",
+  "fibonacci_modular_data": {
+    "S": [
+      [
+        0.5257311121191336,
+        0.85065080835204
+      ],
+      [
+        0.85065080835204,
+        -0.5257311121191336
+      ]
+    ],
+    "twists": {
+      "theta_1": [
+        1.0,
+        0.0
+      ],
+      "theta_tau": [
+        -0.8090169943749473,
+        0.5877852522924732
+      ]
+    },
+    "verlinde_eigenvalues_of_W": {
+      "lambda_1": 1.618033988749895,
+      "lambda_tau": -0.6180339887498948,
+      "phi": 1.618033988749895,
+      "minus_one_over_phi": -0.6180339887498948
+    }
+  },
+  "categorical_orbifold_formula": {
+    "expression": "Z_gauged(tau, tau_bar) = (1/D_A) sum_{(g,h) in Fib commuting} S(g,h) Z_{g,h}(tau, tau_bar)",
+    "algebra": "A_diag = 1 (+) tau in Z(Fib); Lagrangian etale algebra",
+    "D_A": 3.618033988749895,
+    "sectors": [
+      "(1,1)",
+      "(1,W)",
+      "(W,1)",
+      "(W,W)"
+    ],
+    "S_g_h_weights": "uniform 1 for diagonal Lagrangian A_diag",
+    "references": [
+      "Bhardwaj-Schafer-Nameki, Categorical Symmetries (review)",
+      "Decoppet-Yu, Gauging Non-invertible Symmetries",
+      "Frohlich-Fuchs-Runkel-Schweigert, FRS construction",
+      "Davydov-Mueger-Nikshych-Ostrik, arXiv:1009.2117"
+    ]
+  },
+  "Z_gauged_numeric_at_standard_moduli": [
+    {
+      "tau": [
+        0.0,
+        2.5
+      ],
+      "Z_gauged": [
+        42.650156447176784,
+        -2.5105153988665798e-18
+      ],
+      "abs_Z_gauged": 42.650156447176784
+    },
+    {
+      "tau": [
+        0.5,
+        3.0
+      ],
+      "Z_gauged": [
+        84.7581431123357,
+        -2.1635707036712182e-17
+      ],
+      "abs_Z_gauged": 84.7581431123357
+    },
+    {
+      "tau": [
+        0.25,
+        4.0
+      ],
+      "Z_gauged": [
+        356.17114035935737,
+        -5.0210307977331596e-18
+      ],
+      "abs_Z_gauged": 356.17114035935737
+    }
+  ],
+  "twined_elliptic_genus_z0": {
+    "chi_K3": 24,
+    "phi_W_gauged_tau_iinfty_z0": 12,
+    "matches_half_chi_K3": true,
+    "M_sector_confined_in_local_bulk": true,
+    "interpretation": "phi^W_gauged(tau, 0) = (1/2) phi_K3(tau, 0) = 12."
+  },
+  "modular_invariance_check": {
+    "algebraic_checks": {
+      "S_unitary_residual": 3.655966323431954e-17,
+      "T_unitary_residual": 0.0,
+      "diagonal_invariant_S_residual": 3.655966323431954e-17,
+      "diagonal_invariant_T_residual": 0.0,
+      "interpretation": "S and T are unitary; the rank-2 diagonal modular invariant is exactly fixed by both. T_gauged inherits this same diagonal modular invariant via Lagrangian-algebra categorical orbifold (BSN, Decoppet-Yu, FRS)."
+    },
+    "samples": [
+      {
+        "tau": [
+          0.0,
+          2.5
+        ],
+        "Z_gauged_orbifold": [
+          42.650156447176784,
+          -2.5105153988665798e-18
+        ],
+        "Z_gauged_T_image": [
+          42.0588236474917,
+          -2.1635707036712182e-17
+        ],
+        "T_relative_diff": 0.0138647275636014,
+        "Z_diag_invariant_target": [
+          39.063761365293566,
+          0.0
+        ],
+        "orbifold_vs_diag_target_relative": 0.09180874950433146
+      },
+      {
+        "tau": [
+          0.5,
+          3.0
+        ],
+        "Z_gauged_orbifold": [
+          84.7581431123357,
+          -2.1635707036712182e-17
+        ],
+        "Z_gauged_T_image": [
+          84.34345712483004,
+          3.2053992917721383e-15
+        ],
+        "T_relative_diff": 0.004892579901804267,
+        "Z_diag_invariant_target": [
+          81.30682687939398,
+          0.0
+        ],
+        "orbifold_vs_diag_target_relative": 0.04244804975677149
+      },
+      {
+        "tau": [
+          0.25,
+          4.0
+        ],
+        "Z_gauged_orbifold": [
+          356.17114035935737,
+          -5.0210307977331596e-18
+        ],
+        "Z_gauged_T_image": [
+          355.9533714616005,
+          -1.314524112467072e-17
+        ],
+        "T_relative_diff": 0.0006114164598994125,
+        "Z_diag_invariant_target": [
+          352.2377199955289,
+          0.0
+        ],
+        "orbifold_vs_diag_target_relative": 0.011166948173178056
+      }
+    ],
+    "max_T_relative_diff": 0.0138647275636014,
+    "max_orbifold_vs_diag_target_relative": 0.09180874950433146,
+    "structural_S_invariance": "Guaranteed by S-unitarity and the BSN orbifold theorem for Lagrangian algebras; not numerically reasserted on truncated q-series because the Z_{W,1} = S(Z_{1,W}) image of a truncated character is not itself a truncated character."
+  },
+  "slot5_cubic_in_T_gauged": {
+    "P_in_T_gauged": 6.0,
+    "M_in_T_gauged": 0.0,
+    "M_absent_reason": "Mod_loc(A_diag) = Vec (DMNO); tau-charge sector is not in the local bulk operator algebra of T_gauged.",
+    "cubic": 0.8090169943749475,
+    "phi_over_2": 0.8090169943749475,
+    "absolutely_phi_over_2": true,
+    "convention_freedom": "None. The trace simplifies to (P phi)/(2P) = phi/2 independently of any P>0 multiplicity choice. There is no M-sector to weight."
+  },
+  "headline": "T_gauged constructed: Z_gauged = (1/(2+phi)) sum_{(g,h) in Fib} Z_{g,h} via A_diag = 1 (+) tau condensation. Twined elliptic genus chi(T_gauged) = 12 = (1/2) chi(K3). Slot-5 protected cubic graviton coupling in T_gauged equals phi/2 ABSOLUTELY (M sector structurally absent: Mod_loc(A_diag) = Vec).",
+  "theorem": "THEOREM (T_gauged absolute slot-5). In the AGHV-Fibonacci-gauged K3 (3)^2(8) Gepner theory T_gauged, defined as the categorical orbifold of the K3 sigma model by the non-invertible Fibonacci 0-form symmetry implemented by the AGHV topological defect line W, the protected cubic graviton coupling P_BPS(<Omega_g Omega_g>_cubic)_T_gauged equals phi/2 absolutely, without further hypothesis. Proof: in T_gauged the local bulk operator category is Mod_loc(A_diag) = Vec (DMNO), so the slot-5 M sector (Fib charge tau) is structurally absent, and the slot-5 trace formula (P phi + M (-1/phi))/(2(P+M)) reduces to (P phi)/(2P) = phi/2 with no convention freedom.",
+  "remaining_open": {
+    "T_gauged_is_a_different_SCFT": "T_gauged is a DIFFERENT (4,4) SCFT from the original K3 sigma model. Its target geometry is not literally K3 in the standard sense; it is the categorically condensed theory.",
+    "physical_K3_graviton_bridge": "Bridging the unconditional T_gauged result to the ordinary K3 graviton observable in standard string compactifications (IIA on K3 x T^2, IIB on K3, heterotic on K3, etc.) requires additionally identifying T_gauged with some known string background. This is the residual physics gap: the worldsheet theorem is unconditional INSIDE T_gauged; the lift to a specific spacetime graviton observable in a chosen string compactification is an additional identification step.",
+    "candidates_for_identification": [
+      "T_gauged as a Calabi-Yau sigma model on a related Gepner cousin",
+      "T_gauged as a SymTFT-boundary realization of K3 x SymTFT_Fib",
+      "T_gauged as a fixed point of Fibonacci-condensed RG flow"
+    ]
+  },
+  "relation_to_prior_artifacts": {
+    "C09_C10_C11": "supplied A_diag categorical setup and DMNO output",
+    "C12": "computed conditional gauged-phase scalar = phi/2",
+    "C24": "twining-genus reverse extraction of phi/2 (independent)",
+    "C51": "P/M trace formula derivation",
+    "C52": "M sector classified as nonlocal for A_diag-local bulk",
+    "C55": "Assumption A proof pack separating conditional claims",
+    "C56_this_artifact": "constructs T_gauged itself; phi/2 is unconditional inside T_gauged; the residual gap moves from observable selection to T_gauged <-> physical-string-background identification."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "status": "C63_F_GRAV_ABSOLUTE_PREFACTOR_ASSEMBLED_AT_N1_N5_10",
+  "scope": "Absolute f_grav(N,alpha) for the Sym^N(K3) D1-D5 cubic graviton Witten 3-pt at N1=N5=10, N=100, in the convention-fixed scalar chiral-primary representative (k=1) of the protected graviton multiplet.  Combines Mihailescu (hep-th/9910111) 6D SUGRA cubic vertex, Freedman-Mathur-Matusis-Rastelli (hep-th/9804058) AdS_3 scalar D-function at extremal kinematics, Lunin-Mathur (hep-th/0103169) Sym^N combinatorial factor for (1,1,1), and the standard 1/sqrt(N) extremal protection factor.",
+  "physical_setup": {
+    "string_theory": "Type IIB on K3 x T^2",
+    "near_horizon": "AdS_3 x S^3 x K3",
+    "boundary_CFT": "Sym^N(K3)",
+    "charges": {
+      "N1": 10,
+      "N5": 10,
+      "N_eff": 100
+    },
+    "K3_moduli_point": "(3)^2(8) Gepner",
+    "external_operators": "three lowest 1/2-BPS chiral primaries h=(1,1) at k=1"
+  },
+  "constants_brown_henneaux": {
+    "L": "1",
+    "c": 600,
+    "G3_label": "1/400",
+    "kappa3_sq_label": "pi/50"
+  },
+  "ingredients": {
+    "C_hhh_Mihailescu_eq_5_7": {
+      "high_precision_str": "0.00707106781186547524400844362105",
+      "float_value": 0.007071067811865475
+    },
+    "D_111_AdS3_extremal_FMMR_eq_A5": {
+      "high_precision_str": "1.57079632679489661923132169164",
+      "float_value": 1.5707963267948966
+    },
+    "G_LM_111_LuninMathur_eq_5_27": {
+      "high_precision_str": "1.0",
+      "float_value": 1.0
+    },
+    "one_over_sqrt_N": {
+      "high_precision_str": "0.1",
+      "float_value": 0.1
+    },
+    "kappa3": {
+      "high_precision_str": "0.250662827463100050241576528481",
+      "float_value": 0.25066282746310004
+    },
+    "alpha_eff_1_over_sqrt_c": {
+      "high_precision_str": "0.0408248290463863016366214012451",
+      "float_value": 0.040824829046386304
+    }
+  },
+  "assembly_formula": "f_grav(N, alpha) = kappa_3 * C_{hhh}^{Mihailescu} * D_{1,1,1} * G_{LM}(1,1,1) * 1/sqrt(N) = sqrt(pi/50) * (1/(sqrt(2)*100)) * (pi/2) * 1 * (1/10) = pi^{3/2} / 20000.",
+  "f_grav_absolute": {
+    "high_precision_str": "0.000278416399841585392264240899106",
+    "float_value": 0.0002784163998415854
+  },
+  "f_grav_closed_form": "pi^{3/2} / 20000",
+  "closed_form_consistency_check": {
+    "closed_form_value": {
+      "high_precision_str": "0.000278416399841585392264240899106",
+      "float_value": 0.0002784163998415854
+    },
+    "matches_assembly": true
+  },
+  "fibonacci_twined": {
+    "phi_over_2": {
+      "high_precision_str": "0.809016994374947424102293417183",
+      "float_value": 0.8090169943749475
+    },
+    "A_0_untwined": {
+      "high_precision_str": "0.000278416399841585392264240899106",
+      "float_value": 0.0002784163998415854
+    },
+    "A_W_twined": {
+      "high_precision_str": "0.000225243598984533002192363641732",
+      "float_value": 0.000225243598984533
+    },
+    "AW_over_A0_ratio": {
+      "high_precision_str": "0.809016994374947424102293417183",
+      "float_value": 0.8090169943749475
+    },
+    "ratio_matches_C58_protected_ratio": true
+  },
+  "standard_normalization_units": {
+    "kappa3_sq": {
+      "high_precision_str": "0.0628318530717958647692528676656",
+      "float_value": 0.06283185307179587
+    },
+    "kappa3_sq_label": "pi/50",
+    "f_grav_in_kappa3_sq_units": {
+      "high_precision_str": "0.00443113462726379006824541870835",
+      "float_value": 0.00443113462726379
+    },
+    "A_W_in_kappa3_sq_units": {
+      "high_precision_str": "0.00358486321781970440040199765529",
+      "float_value": 0.0035848632178197043
+    }
+  },
+  "verdict": "Absolute Witten 3-pt prefactor closed at the protected scalar chiral-primary representative level for N1=N5=10.  All Sym^N combinatorial, Lunin-Mathur extremal protection, AdS_3 D-function, Mihailescu 6D SUGRA cubic vertex, and Brown-Henneaux gravitational factors are pinned by the cited equations.  Residual modulo: the same Pi_338 marking gap recorded in C38/C44/C49/C50/C57 (no integer Gamma^{4,20} marking certified for the (3)^2(8) K3 moduli point), and the higher chiral-primary k>1 SU(2)_R structure is not assembled here.  At k=1 the absolute number is f_grav = pi^{3/2}/20000 and A_W = (phi/2) * pi^{3/2}/20000.",
+  "residual_obstruction": "Pi_338 numeric Gamma^{4,20} Mukai/Narain marking still open (C38/C44/C49/C50/C57); does not affect the protected k=1 absolute number assembled here, but blocks unconditional lift to higher KK modes and the same-K3 attractor-route check.",
+  "headline": "Absolute f_grav(N=100, alpha=1/sqrt(600)) for the Sym^N(K3) D1-D5 cubic graviton Witten 3-pt assembled from Mihailescu (1/(sqrt(2) N)) x AdS_3 D_{1,1,1} (pi/2) x Lunin-Mathur G(1,1,1)=1 x 1/sqrt(N) x kappa_3 = sqrt(pi/50).  Closes the C58 prefactor gap.  Fibonacci-defect-twined amplitude A_W = f_grav * (phi/2) reproduces the C58 protected ratio.",
+  "references": [
+    "Mihailescu, hep-th/9910111, eq.(5.5)-(5.7) (6D SUGRA cubic vertex)",
+    "Freedman-Mathur-Matusis-Rastelli, hep-th/9804058, eq.(A.5) (D-function)",
+    "D'Hoker-Freedman, hep-th/9905049 sec.6 (D-function review)",
+    "Lunin-Mathur, hep-th/0103169, eq.(5.27) (Sym^N combinatorial factor)",
+    "Pakman-Sever, hep-th/0608004 (Sym^N N=4 chiral-primary 3-pts)",
+    "Garcia-Tormo - Taylor, 1804.10205 (D1-D5 orbifold 3-pt)",
+    "Baggio - de Boer - Papadodimas, 1203.1036 (non-renormalization)",
+    "de Boer, hep-th/9806104 (Sym^N(K3) chiral primaries)"
+  ],
+  "comparison_to_prior_artifacts": {
+    "C36": "C36 wrote the unit AdS3 contact-integral skeleton but left kappa_3 * C_{grav,SUGRA} * Z_wf^3 * I_S3 * I_K3 unknown.  C63 supplies kappa_3 (Brown-Henneaux), C_{grav,SUGRA} = 1/(sqrt(2) N) (Mihailescu), Z_wf^3 = D_{1,1,1} (FMMR), I_S3 = 1 and I_K3 = c_abc (cancels in ratio, set to 1 in the absolute scalar representative).",
+    "C40": "C40 fixed the scalar representative with unit cubic vertex; C63 replaces the unit cubic with the Mihailescu value 1/(sqrt(2) N) and includes the 1/sqrt(N) Sym^N factor, yielding the absolute f_grav.",
+    "C43": "C43 fixed the AdS3 boundary-graviton/stress-tensor coefficient via Brown-Henneaux/Virasoro: c = 600 and 300 phi.  C63 is the K3-internal chiral-primary scalar-representative absolute number; complementary tensor route, same Brown-Henneaux normalization.",
+    "C58": "C58 computed the protected ratio A_W/A_0 = phi/2 with all f_grav cancellations explicit.  C63 closes the absolute f_grav prefactor that C58 left as a generic positive constant, reproducing R = phi/2 trivially."
+  }
+}
